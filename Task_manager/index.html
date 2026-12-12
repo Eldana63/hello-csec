@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   <link rel="stylesheet" href="css/style.css"> 
     <title>Task Manager</title>
   </head>
 <body>
@@ -15,7 +16,7 @@
         </p>
     </nav>
     <h1>Task Manager</h1>
-    <img src="asset/profile.jpg" alt="profile"width="200">
+    <img src="Asset/profile.jpg" alt="profile"width="200">
         <ul align="center">
             <p>Name: Sara </p>
             <p>Age: 20</p>
@@ -46,11 +47,13 @@
         </form>
     </section>
     <section id="dashboard">
+       <div class="dashboard-cards">
        <h1>Dash Board</h1>
        <p>Total Task: 6</p>
        <p>Completed Task: 3</p>
        <p>Pending Task: 2</p>
        <p>Over due: 1</p>
+       </div>
     </section>
     <section> 
         <form>
@@ -65,7 +68,7 @@
                 <lable for="date">Due date</lable>
                 <input type="date" id="date" name="date">
                 <br><br>
-            <lable type="priority">priority</lable>
+            <lable for="priority">priority</lable>
             <select id="priority" id="priority">
                 <option value="high">High</option>
                 <option value="medium">Medium</option>
@@ -193,7 +196,6 @@
         </p>
         <p>&copy; 2026 Task Manager. All rights reserved.</p>
     </section>
-    </footer>
-</footer>
+   </footer>
 </body>
 </html>

@@ -1,0 +1,212 @@
+:root {
+  --main-color: #f4b6cc;
+  --light-pink: #fde8ef;
+  --background: #fff7fa;
+  --white: #ffffff;
+  --text-color: #444;
+  --spacing: 16px;
+  --radius: 10px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--text-color);
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: var(--spacing);
+}
+
+h1,
+h2,
+h3 {
+  color: #b85c83;
+}
+
+header {
+  background-color: var(--white);
+  padding: 20px;
+  text-align: center;
+  border-radius: var(--radius);
+  margin-bottom: 20px;
+}
+
+/* 6. NAVIGATION */
+nav {
+  text-align: right;
+}
+
+nav a {
+  color: var(--text-color);
+  text-decoration: none;
+  margin: 5px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #d45d91;
+}
+
+/* 7. PROFILE IMAGE */
+img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+}
+
+/* 8. SECTIONS */
+section {
+  background-color: var(--white);
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: var(--radius);
+}
+
+/* 9. FORM ELEMENTS */
+input,
+textarea,
+select {
+  padding: 8px;
+  margin: 5px;
+  border: 1px solid var(--main-color);
+  border-radius: 5px;
+}
+
+/* Attribute selector */
+input[type="text"] {
+  width: 220px;
+}
+
+/* 10. BUTTONS */
+button {
+  background-color: var(--main-color);
+  color: #333;
+  padding: 9px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #e995b5;
+}
+
+/* 11. TASK TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 10px;
+  text-align: left;
+  border: 1px solid var(--main-color);
+}
+
+th {
+  background-color: var(--light-pink);
+}
+
+/* 12. FOOTER */
+footer {
+  background-color: var(--light-pink);
+  padding: 20px;
+  text-align: center;
+  border-radius: var(--radius);
+}
+
+.highlight {
+  background-color: var(--light-pink);
+  padding: 10px;
+}
+
+nav > a {
+  display: inline-block;
+}
+
+nav {
+  text-align: center;
+}
+
+nav a {
+  margin: 5px;
+}
+
+table {
+  font-size: 12px;
+}
+
+input,
+textarea,
+select {
+  max-width: 100%;
+}
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.dashboard-cards h1 {
+  grid-column: 1 / -1;
+}
+
+.dashboard-cards p {
+  background-color: var(--light-pink);
+  padding: 20px;
+  border-radius: var(--radius);
+  text-align: center;
+  margin: 0;
+}
+nav p {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--text-color);
+  transition: 0.3s;
+}
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #b85c83;
+}
+@media (min-width: 768px) {
+  .dashboard-cards {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (min-width: 1280px) {
+  main {
+    max-width: 1200px;
+    margin: auto;
+  }
+}
+/* Make table responsive */
+#MyTask {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  min-width: 800px;
+  border-collapse: collapse;
+}
