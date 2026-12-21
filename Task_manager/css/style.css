@@ -210,3 +210,143 @@ table {
   min-width: 800px;
   border-collapse: collapse;
 }
+
+/* PROFESSIONAL HEADER */
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  background: white;
+  padding: 20px 30px;
+  border-radius: var(--radius);
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.brand h1 {
+  margin: 0;
+}
+
+.brand p,
+.profile p {
+  margin: 5px 0;
+  font-size: 13px;
+  color: #777;
+}
+
+/* PROFESSIONAL HEADER */
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  background: white;
+  padding: 20px 30px;
+  border-radius: var(--radius);
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.brand h1 {
+  margin: 0;
+}
+
+.brand p,
+.profile p {
+  margin: 5px 0;
+  font-size: 13px;
+  color: #777;
+}
+
+.main-nav {
+  display: flex;
+  gap: 20px;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: bold;
+}
+
+.main-nav a:hover {
+  color: #d45d91;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.profile img {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+}
+
+.main-nav {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: var(--text-color);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 7px 12px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.main-nav a:hover {
+  background-color: var(--light-pink);
+  color: #b85c83;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.profile img {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+}
+
+/* SEARCH AND FILTER */
+.search-filter form {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.search-filter input {
+  flex: 1;
+  min-width: 150px;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .top-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .main-nav {
+    flex-wrap: wrap;
+  }
+
+  .search-filter form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

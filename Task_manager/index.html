@@ -7,22 +7,43 @@
     <title>Task Manager</title>
   </head>
 <body>
-  <header>
-    <nav>
-        <p align="right">
-        <a href="#dashboard"> DashBoard    </a>&nbsp;&nbsp;
-        <a href="#MyTask">My Task      </a>&nbsp;&nbsp;
-        <a href="#contactUs">contact us   </a>
-        </p>
+ 
+<header class="top-header">
+    <div class="brand">
+        <h1>Task Manager</h1>
+        <p>Stay organized. Get things done.</p>
+    </div>
+
+    <nav class="main-nav">
+        <a href="#dashboard">Dashboard</a>
+        <a href="#MyTask">My Tasks</a>
+        <a href="#contactUs">Contact</a>
     </nav>
-    <h1>Task Manager</h1>
-    <img src="Asset/profile.jpg" alt="profile"width="200">
-        <ul align="center">
-            <p>Name: Sara </p>
-            <p>Age: 20</p>
-            <p>Major: computer science</p>
-        </ul>
-  </header>
+
+    <div class="profile">
+        <img src="Asset/profile.jpg" alt="Profile">
+        <div>
+            <strong>Sara</strong>
+            <p>Computer Science Student</p>
+        </div>
+    </div>
+</header>
+
+<section class="search-filter">
+    <form>
+        <input type="search" id="search"
+               placeholder="Search your tasks...">
+        <select id="filter-status" name="status">
+            <option value="">All Tasks</option>
+            <option value="pending">Pending</option>
+            <option value="in-progress">In Progress</option>
+            <option value="completed">Completed</option>
+            <option value="overdue">Overdue</option>
+        </select>
+        <button type="submit">Search / Filter</button>
+    </form>
+</section>
+
   <main>
     <section>
         <h2>Search Task</h2>
@@ -106,77 +127,80 @@
      <table border="1">
         <thead>
             <tr>
+                <th>Completed</th>
                 <th>Task Title</th>
                 <th>Description</th>
                 <th>Due Date</th>
                 <th>Priority</th>
                 <th>Category</th>
                 <th>Status</th>
-                <th>Completed</th>
                 <th>Actions</th>
             </tr>
         </thead>
         <tbody>
             <tr>
+                <td><input type="checkbox"></td>
                 <td>HTML Assignment</td>
                 <td>Practice HTML forms and tables</td>
                 <td>2026-12-12</td>
                 <td>High</td>
                 <td>Study</td>
                 <td>In Progress</td>
-                <td><input type="checkbox"></td>
+                
                 <td>
                     <button type="button">Edit</button>
                     <button type="button">Delete</button>
                 </td>
             </tr>
             <tr>
+                <td><input type="checkbox"></td>
                 <td>Practice Python</td>
                 <td>Practice </td>
                 <td>2026-12-12</td>
                 <td>Medium</td>
                 <td>Study</td>
                 <td>In Progress</td>
-                <td><input type="checkbox"></td>
+                
                 <td>
                     <button type="button">Edit</button>
                     <button type="button">Delete</button>
                 </td>
             </tr>
             <tr>
+                <td><input type="checkbox"></td>
                 <td>Read a book</td>
                 <td>    </td>
                 <td>2026-12-13</td>
                 <td>Low</td>
                 <td>Personal</td>
                 <td>Pending</td>
-                <td><input type="checkbox"></td>
                 <td>
                     <button type="button">Edit</button>
                     <button type="button">Delete</button>
                 </td>
             </tr>
             <tr>
+                <td><input type="checkbox"></td>
                 <td>Complete assignment</td>
                 <td> </td>
                 <td>2026-12-09</td>
                 <td>High</td>
                 <td>Study</td>
                 <td>Overdue</td>
-                <td><input type="checkbox"></td>
                 <td>
                     <button type="button">Edit</button>
                     <button type="button">Delete</button>
                 </td>
             </tr>
             <tr>
+                <td><input type="checkbox"></td>
                 <td>Organize my room</td>
                 <td> </td>
                 <td>2026-12-15</td>
                 <td>Medium</td>
                 <td>Personal</td>
                 <td>Pending</td>
-                <td><input type="checkbox"></td>
+              
                 <td>
                     <button type="button">Edit</button>
                     <button type="button">Delete</button>
