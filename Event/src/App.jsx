@@ -45,6 +45,26 @@ function Sidebar({ isOpen, closeMenu }) {
 }
 
 function Home({ events, onDelete, onEdit }) {
+  const [apiEvents, setApiEvents] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState("");
+  useEffect(() => {
+    fetch("https://jsonplaceholder.typicode.com/posts?_limit=3")
+      .then((response) => {
+        if (!response.ok) {
+          throw new Error("Failed to load data");
+        }
+        return response.json();
+      })
+      .then((data) => {
+        setApiEvents(data);
+        setLoading(false);
+      })
+      .catch(() => {
+        setError("Could not load sample events");
+        setLoading(false);
+      });
+  }, []);
   return (
     <div>
       <h1>Upcoming Events</h1>
@@ -72,6 +92,22 @@ function Home({ events, onDelete, onEdit }) {
           </div>
         ))}
       </div>
+      <section>
+        {loading && <p>Loading events...</p>}
+
+        {error && <p>{error}</p>}
+
+        {!loading && !error && (
+          <div className="api-event-grid">
+            {apiEvents.map((item) => (
+              <div className="api-event-card" key={item.id}>
+                <h3>{item.title}</h3>
+                <p>{item.body}</p>
+              </div>
+            ))}
+          </div>
+        )}
+      </section>
     </div>
   );
 }
