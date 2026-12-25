@@ -1,0 +1,278 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f8f7ff;
+  color: #292544;
+}
+
+/* NAVBAR */
+.navbar {
+  min-height: 85px;
+  padding: 12px 30px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 3px 15px rgba(88, 67, 196, 0.08);
+  position: relative;
+  z-index: 5;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.nav-left h2 {
+  color: #5843c4;
+  margin: 0;
+  font-size: 25px;
+}
+
+.menu-btn {
+  background: #f1efff;
+  color: #5843c4;
+  border: none;
+  border-radius: 9px;
+  padding: 10px 13px;
+  font-size: 21px;
+  cursor: pointer;
+}
+
+/* PROFILE AND CREATE BUTTON */
+.nav-right {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+}
+
+.profile {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #eeeaff;
+  display: grid;
+  place-items: center;
+  color: #5843c4;
+}
+
+.create-btn {
+  background: #5843c4;
+  color: white;
+  text-decoration: none;
+  padding: 9px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.create-btn:hover {
+  background: #4532a5;
+}
+
+/* SIDEBAR */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -280px;
+  width: 260px;
+  height: 100vh;
+  padding: 30px 22px;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(18px);
+  box-shadow: 5px 0 25px rgba(88, 67, 196, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  z-index: 20;
+  transition: left 0.3s ease;
+}
+
+.sidebar.open {
+  left: 0;
+}
+
+.sidebar h2 {
+  color: #5843c4;
+  margin: 25px 0 10px;
+  position: relative;
+  top: -55px;
+  left: 20px;
+}
+
+.sidebar a {
+  color: #393253;
+  background: rgba(241, 239, 255, 0.8);
+  text-decoration: none;
+  padding: 13px;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.sidebar a:hover {
+  background: #e5e0ff;
+  color: #5843c4;
+}
+
+.close-btn {
+  align-self: flex-end;
+  border: none;
+  background: #f1efff;
+  color: #5843c4;
+  border-radius: 7px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+/* TRANSPARENT BACKGROUND OVERLAY */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(35, 27, 75, 0.16);
+  backdrop-filter: blur(2px);
+  z-index: 15;
+}
+
+/* MAIN CONTENT */
+.main-content {
+  max-width: 1200px;
+  margin: auto;
+  padding: 35px;
+}
+
+.main-content h1 {
+  color: #30266d;
+}
+
+/* FORM */
+.form-container {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(88, 67, 196, 0.08);
+}
+
+.form-container h1 {
+  color: #5843c4;
+}
+
+.form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-container label {
+  font-weight: 600;
+}
+
+.form-container input,
+.form-container textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e1def2;
+  border-radius: 8px;
+  background: rgba(248, 247, 255, 0.7);
+  font: inherit;
+  outline: none;
+}
+
+.form-container input:focus,
+.form-container textarea:focus {
+  border-color: #5843c4;
+  box-shadow: 0 0 0 3px rgba(88, 67, 196, 0.1);
+}
+
+.form-container textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.form-container button {
+  padding: 12px;
+  background: #5843c4;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.form-container button:hover {
+  background: #4532a5;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .navbar {
+    padding: 12px 15px;
+  }
+
+  .nav-left h2 {
+    font-size: 20px;
+  }
+
+  .main-content {
+    padding: 20px 15px;
+  }
+
+  .form-container {
+    padding: 20px;
+  }
+}
+.event-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.event-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 18px rgba(40, 30, 90, 0.08);
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+
+.event-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(40, 30, 90, 0.14);
+}
+
+.event-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.event-card h2,
+.event-card p {
+  margin: 12px 18px;
+}
+
+.event-card button {
+  margin: 12px 18px 18px;
+}
+.view-btn {
+  display: inline-block;
+  margin: 10px 18px;
+  color: #5843c4;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.view-btn:hover {
+  text-decoration: underline;
+}
