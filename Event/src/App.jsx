@@ -51,13 +51,37 @@ function Home({ events, onDelete, onEdit }) {
   useEffect(() => {
     fetch("https://jsonplaceholder.typicode.com/posts?_limit=3")
       .then((response) => {
-        if (!response.ok) {
-          throw new Error("Failed to load data");
-        }
+        if (!response.ok) throw new Error("Failed to load events");
         return response.json();
       })
       .then((data) => {
-        setApiEvents(data);
+        const sampleEvents = [
+          {
+            id: data[0].id,
+            title: "AI & Technology Workshop",
+            date: "January 15, 2027",
+            location: "ASTU Main Campus",
+            description:
+              "Explore artificial intelligence and emerging technologies.",
+          },
+          {
+            id: data[1].id,
+            title: "Student Entrepreneurship Forum",
+            date: "January 20, 2027",
+            location: "University Auditorium",
+            description: "Learn how to turn innovative ideas into startups.",
+          },
+          {
+            id: data[2].id,
+            title: "Campus Innovation Day",
+            date: "January 25, 2027",
+            location: "ASTU Innovation Hub",
+            description:
+              "Discover student projects, creativity, and innovation.",
+          },
+        ];
+
+        setApiEvents(sampleEvents);
         setLoading(false);
       })
       .catch(() => {
@@ -102,7 +126,9 @@ function Home({ events, onDelete, onEdit }) {
             {apiEvents.map((item) => (
               <div className="api-event-card" key={item.id}>
                 <h3>{item.title}</h3>
-                <p>{item.body}</p>
+                <p>📅 {item.date}</p>
+                <p>📍 {item.location}</p>
+                <p>{item.description}</p>
               </div>
             ))}
           </div>
